@@ -1,0 +1,28 @@
+{
+  "contactDetails": [
+    {
+      "id": "05ee",
+      "name": "arun",
+      "email": "arun897",
+      "phno": "7890"
+    },
+    {
+      "id": "67cc",
+      "name": "bicha",
+      "email": "bicha@123",
+      "phno": "6789"
+    },
+    {
+      "id": "5211",
+      "name": "bicha",
+      "email": "bicha@123",
+      "phno": "6789"
+    },
+    {
+      "id": "5451",
+      "name": "john",
+      "email": "john890@gmail.com",
+      "phno": "89077"
+    }
+  ]
+}
